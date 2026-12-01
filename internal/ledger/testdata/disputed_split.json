@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "auditTick": 100,
+  "events": [
+    {"seq": 1, "atTick": 1, "kind": "allot", "team": "red", "lotId": "L1",
+     "purpose": "alpha", "validFrom": 1, "validUntil": 200, "unit": 1, "quantity": 5},
+    {"seq": 2, "atTick": 2, "kind": "allot", "team": "red", "lotId": "L2",
+     "purpose": "alpha", "validFrom": 2, "validUntil": 200, "unit": 1, "quantity": 5},
+    {"seq": 3, "atTick": 5, "kind": "move", "team": "red", "toTeam": "blue",
+     "amount": 6, "movePurpose": "alpha"}
+  ],
+  "balances": [
+    {"team": "blue", "purpose": "alpha", "quantity": 6},
+    {"team": "red", "purpose": "alpha", "quantity": 4}
+  ]
+}

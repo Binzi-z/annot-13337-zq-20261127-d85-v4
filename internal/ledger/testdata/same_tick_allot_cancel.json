@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "auditTick": 100,
+  "events": [
+    {"seq": 1, "atTick": 7, "kind": "allot", "team": "red", "lotId": "L1",
+     "purpose": "alpha", "validFrom": 7, "validUntil": 200, "unit": 1, "quantity": 5},
+    {"seq": 2, "atTick": 7, "kind": "recall", "team": "red", "refLot": "L1",
+     "refBatch": "B-x", "quantity": 5}
+  ],
+  "balances": [
+    {"team": "red", "purpose": "alpha", "quantity": 0}
+  ]
+}

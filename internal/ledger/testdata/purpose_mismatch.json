@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "auditTick": 100,
+  "events": [
+    {"seq": 1, "atTick": 1, "kind": "allot", "team": "red", "lotId": "L-A",
+     "purpose": "alpha", "validFrom": 1, "validUntil": 200, "unit": 1, "quantity": 50},
+    {"seq": 2, "atTick": 4, "kind": "move", "team": "red", "toTeam": "blue",
+     "amount": 50, "movePurpose": "beta"}
+  ],
+  "balances": []
+}
